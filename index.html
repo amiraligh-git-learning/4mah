@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en" class="is-locked">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+  <title>A Little Universe for Mahshid</title>
+  <meta name="description" content="A small, quiet universe made just for Mahshid: a birthday surprise under the stars.">
+  <meta name="author" content="Amirali">
+  <meta name="theme-color" content="#0a1030">
+  <meta name="color-scheme" content="dark">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="A Little Universe for Mahshid">
+  <meta property="og:description" content="A small, quiet universe made just for Mahshid: a birthday surprise under the stars.">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="A Little Universe for Mahshid">
+  <meta name="twitter:description" content="A small, quiet universe made just for Mahshid: a birthday surprise under the stars.">
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a1030'/%3E%3Cpath d='M42 10a24 24 0 1 0 12 32 20 20 0 0 1-12-32z' fill='%23ffe9b8'/%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&amp;family=Jost:wght@300;400;500&amp;family=Pinyon+Script&amp;display=swap">
+  <link rel="stylesheet" href="css/style.css">
+
+  <noscript>
+    <style>
+      html.is-locked, html.is-locked body { overflow: auto !important; }
+      .intro, .envelope-wrap { display: none !important; }
+      main { opacity: 1 !important; visibility: visible !important; }
+      .reveal, .split .word { opacity: 1 !important; transform: none !important; }
+      .letter-wrap { grid-template-rows: 1fr !important; }
+      .letter-wrap__inner { visibility: visible !important; }
+    </style>
+  </noscript>
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to the surprise</a>
+
+  <!-- Shared SVG artwork: moon, flowers, sparkles. Referenced with <use>. -->
+  <svg class="svg-defs" width="0" height="0" aria-hidden="true" focusable="false">
+    <defs>
+      <linearGradient id="g-pink" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#fff1f6"/>
+        <stop offset="1" stop-color="#f4a6c9"/>
+      </linearGradient>
+      <linearGradient id="g-lav" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#f6f0ff"/>
+        <stop offset="1" stop-color="#b59af0"/>
+      </linearGradient>
+      <radialGradient id="moon-fill" cx=".35" cy=".4" r=".85">
+        <stop offset="0" stop-color="#fffbf0"/>
+        <stop offset=".55" stop-color="#f9ecd0"/>
+        <stop offset="1" stop-color="#e3cfa8"/>
+      </radialGradient>
+      <mask id="moon-cut" maskUnits="userSpaceOnUse" x="0" y="0" width="200" height="200">
+        <rect width="200" height="200" fill="#fff"/>
+        <circle cx="140" cy="82" r="72" fill="#000"/>
+      </mask>
+
+      <symbol id="moon-art" viewBox="0 0 200 200">
+        <g mask="url(#moon-cut)">
+          <circle cx="100" cy="100" r="80" fill="url(#moon-fill)"/>
+          <circle cx="52" cy="112" r="9" fill="#d9c49c" opacity=".35"/>
+          <circle cx="70" cy="146" r="6" fill="#d9c49c" opacity=".3"/>
+          <circle cx="44" cy="84" r="5" fill="#d9c49c" opacity=".3"/>
+          <circle cx="86" cy="164" r="4" fill="#d9c49c" opacity=".25"/>
+        </g>
+      </symbol>
+
+      <symbol id="sparkle" viewBox="0 0 24 24">
+        <path d="M12 1c.8 6.2 4.8 10.2 11 11-6.2.8-10.2 4.8-11 11-.8-6.2-4.8-10.2-11-11 6.2-.8 10.2-4.8 11-11z"/>
+      </symbol>
+
+      <symbol id="blossom" viewBox="0 0 100 100">
+        <g fill="url(#g-pink)" stroke="#fff" stroke-opacity=".35" stroke-width=".8">
+          <path d="M50 50C35 42 32 18 50 6c18 12 15 36 0 44z"/>
+          <path d="M50 50C35 42 32 18 50 6c18 12 15 36 0 44z" transform="rotate(72 50 50)"/>
+          <path d="M50 50C35 42 32 18 50 6c18 12 15 36 0 44z" transform="rotate(144 50 50)"/>
+          <path d="M50 50C35 42 32 18 50 6c18 12 15 36 0 44z" transform="rotate(216 50 50)"/>
+          <path d="M50 50C35 42 32 18 50 6c18 12 15 36 0 44z" transform="rotate(288 50 50)"/>
+        </g>
+        <circle cx="50" cy="50" r="6" fill="#ffe9b8"/>
+        <g fill="#f0b455">
+          <circle cx="50" cy="40" r="1.4"/><circle cx="59" cy="47" r="1.4"/><circle cx="56" cy="58" r="1.4"/>
+          <circle cx="44" cy="58" r="1.4"/><circle cx="41" cy="47" r="1.4"/>
+        </g>
+      </symbol>
+
+      <symbol id="daisy" viewBox="0 0 100 100">
+        <g fill="url(#g-lav)" fill-opacity=".92" stroke="#fff" stroke-opacity=".3" stroke-width=".6">
+          <ellipse cx="50" cy="27" rx="6.5" ry="20"/>
+          <ellipse cx="50" cy="27" rx="6.5" ry="20" transform="rotate(36 50 50)"/>
+          <ellipse cx="50" cy="27" rx="6.5" ry="20" transform="rotate(72 50 50)"/>
+          <ellipse cx="50" cy="27" rx="6.5" ry="20" transform="rotate(108 50 50)"/>
+          <ellipse cx="50" cy="27" rx="6.5" ry="20" transform="rotate(144 50 50)"/>
+          <ellipse cx="50" cy="27" rx="6.5" ry="20" transform="rotate(180 50 50)"/>
+          <ellipse cx="50" cy="27" rx="6.5" ry="20" transform="rotate(216 50 50)"/>
+          <ellipse cx="50" cy="27" rx="6.5" ry="20" transform="rotate(252 50 50)"/>
+          <ellipse cx="50" cy="27" rx="6.5" ry="20" transform="rotate(288 50 50)"/>
+          <ellipse cx="50" cy="27" rx="6.5" ry="20" transform="rotate(324 50 50)"/>
+        </g>
+        <circle cx="50" cy="50" r="8" fill="#ffe9b8"/>
+        <circle cx="50" cy="50" r="4" fill="#f5c872"/>
+      </symbol>
+
+      <symbol id="sprig" viewBox="0 0 120 240">
+        <g fill="none" stroke="#b9a4ee" stroke-opacity=".7" stroke-width="1.6" stroke-linecap="round">
+          <path d="M60 238C54 190 72 150 58 96 52 74 56 56 60 46"/>
+          <path d="M60 130C74 122 84 108 88 90"/>
+          <path d="M58 168C44 164 34 156 28 142"/>
+        </g>
+        <path d="M57 190C38 186 28 170 26 156 44 158 56 172 57 190z" fill="#9f8be0" fill-opacity=".42"/>
+        <path d="M66 140C84 134 96 118 98 104 80 108 68 122 66 140z" fill="#9f8be0" fill-opacity=".38"/>
+        <path d="M59 110C42 106 34 94 34 82 48 84 58 96 59 110z" fill="#b59af0" fill-opacity=".35"/>
+        <use href="#blossom" x="30" y="6" width="60" height="60"/>
+        <use href="#blossom" x="74" y="56" width="30" height="30"/>
+        <use href="#daisy" x="8" y="122" width="32" height="32"/>
+      </symbol>
+    </defs>
+  </svg>
+
+  <!-- Living sky: gradient, canvas (stars, petals, particles), clouds -->
+  <div class="sky-bg" aria-hidden="true"></div>
+  <canvas id="sky" aria-hidden="true"></canvas>
+  <div class="clouds" aria-hidden="true">
+    <span class="cloud cloud--1"></span>
+    <span class="cloud cloud--2"></span>
+    <span class="cloud cloud--3"></span>
+  </div>
+
+  <!-- Music toggle (never autoplays) -->
+  <button class="music-toggle" id="music" type="button" aria-pressed="false" aria-label="Play background music">
+    <svg class="music-toggle__note" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M9 18V5l11-2v13"/>
+      <circle cx="6" cy="18" r="3"/>
+      <circle cx="17" cy="16" r="3"/>
+    </svg>
+    <svg class="music-toggle__bars" viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
+      <rect x="4" y="6" width="3" height="12" rx="1.5"/>
+      <rect x="10.5" y="6" width="3" height="12" rx="1.5"/>
+      <rect x="17" y="6" width="3" height="12" rx="1.5"/>
+    </svg>
+  </button>
+
+  <!-- 1. INTRODUCTION -->
+  <section class="intro" id="intro" aria-label="Introduction">
+    <div class="intro__moon" aria-hidden="true">
+      <div class="moon-body">
+        <div class="moon-halo"></div>
+        <svg class="moon-svg" viewBox="0 0 200 200"><use href="#moon-art"/></svg>
+      </div>
+    </div>
+
+    <div class="intro__inner">
+      <h1 class="intro__title split" style="--base:500ms">Some moments deserve something special...</h1>
+      <p class="intro__for reveal" style="--d:2600ms">
+        For Mahshid
+        <svg class="sparkle" viewBox="0 0 24 24" aria-hidden="true"><use href="#sparkle"/></svg>
+      </p>
+      <button class="btn reveal" id="start" type="button" style="--d:3400ms">
+        <span>Discover Your Surprise</span>
+        <svg class="btn__arrow" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </button>
+    </div>
+  </section>
+
+  <main id="main" tabindex="-1">
+
+    <!-- 2. MAIN BIRTHDAY EXPERIENCE -->
+    <section class="hero" id="hero" aria-labelledby="hero-title">
+      <div class="hero__glow" aria-hidden="true"></div>
+
+      <div class="hero__moon" aria-hidden="true">
+        <div class="moon-body">
+          <div class="moon-halo"></div>
+          <svg class="moon-svg" viewBox="0 0 200 200"><use href="#moon-art"/></svg>
+        </div>
+      </div>
+
+      <div class="floaters" aria-hidden="true">
+        <svg class="drift" style="--x:8%;--y:20%;--s:38px;--dur:11s;--delay:-3s;--dx:16px;--rot:24deg" viewBox="0 0 100 100"><use href="#blossom"/></svg>
+        <svg class="drift" style="--x:82%;--y:34%;--s:30px;--dur:13s;--delay:-6s;--dx:-14px;--rot:-30deg" viewBox="0 0 100 100"><use href="#daisy"/></svg>
+        <svg class="drift" style="--x:16%;--y:62%;--s:26px;--dur:12s;--delay:-1s;--dx:12px;--rot:40deg" viewBox="0 0 100 100"><use href="#daisy"/></svg>
+        <svg class="drift" style="--x:74%;--y:70%;--s:44px;--dur:15s;--delay:-9s;--dx:-18px;--rot:-18deg" viewBox="0 0 100 100"><use href="#blossom"/></svg>
+        <svg class="drift" style="--x:44%;--y:12%;--s:22px;--dur:10s;--delay:-5s;--dx:10px;--rot:32deg" viewBox="0 0 100 100"><use href="#blossom"/></svg>
+        <svg class="drift" style="--x:90%;--y:12%;--s:24px;--dur:14s;--delay:-8s;--dx:-10px;--rot:-26deg" viewBox="0 0 100 100"><use href="#blossom"/></svg>
+        <svg class="drift" style="--x:34%;--y:82%;--s:28px;--dur:12.5s;--delay:-2s;--dx:14px;--rot:22deg" viewBox="0 0 100 100"><use href="#daisy"/></svg>
+      </div>
+
+      <div class="hero__content">
+        <p class="eyebrow reveal" style="--d:500ms">A Little Universe for Mahshid</p>
+        <h2 class="display split" id="hero-title" style="--base:800ms">Happy Birthday, <em class="name">Mahshid</em></h2>
+        <p class="lede reveal" style="--d:2000ms">Today is a little reminder that the world is more beautiful with people who bring their own light into it.</p>
+      </div>
+
+      <a class="scroll-cue reveal" href="#letter" style="--d:3200ms">
+        <span>Scroll gently</span>
+        <i class="scroll-cue__line" aria-hidden="true"></i>
+      </a>
+
+      <div class="sprig sprig--left" aria-hidden="true"><svg viewBox="0 0 120 240"><use href="#sprig"/></svg></div>
+      <div class="sprig sprig--right" aria-hidden="true"><svg viewBox="0 0 120 240"><use href="#sprig"/></svg></div>
+    </section>
+
+    <!-- 3. PERSONAL BIRTHDAY LETTER -->
+    <section class="chapter" id="letter" aria-labelledby="letter-title">
+      <header class="chapter__head">
+        <p class="eyebrow reveal">Chapter I</p>
+        <h2 class="title split" id="letter-title">A letter, just for you</h2>
+      </header>
+
+      <div class="letter-stage" id="letter-stage">
+        <div class="envelope-wrap" id="envelope-wrap">
+          <div class="envelope-wrap__inner">
+            <button class="envelope reveal" id="envelope" type="button" aria-expanded="false" aria-controls="letter-card" aria-label="Open the letter">
+              <span class="env-back"></span>
+              <span class="env-paper"></span>
+              <span class="env-front"></span>
+              <span class="env-flap"></span>
+              <span class="env-seal" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg>
+              </span>
+            </button>
+            <p class="hint reveal" style="--d:300ms">Tap the envelope to open it</p>
+          </div>
+        </div>
+
+        <div class="letter-wrap" id="letter-wrap">
+          <div class="letter-wrap__inner">
+            <article class="letter" id="letter-card" tabindex="-1" aria-label="A letter from Amirali">
+              <svg class="letter__flower letter__flower--tr" viewBox="0 0 100 100" aria-hidden="true"><use href="#blossom"/></svg>
+              <svg class="letter__flower letter__flower--bl" viewBox="0 0 100 100" aria-hidden="true"><use href="#daisy"/></svg>
+              <p class="letter__dear">Dear Mahshid,</p>
+              <p>Happy Birthday!</p>
+              <p>I hope this new chapter of your life brings you beautiful moments, exciting opportunities, peaceful days, and countless reasons to smile.</p>
+              <p>May you get closer to everything you’ve been dreaming of, discover new adventures, and never stop being curious about the world.</p>
+              <p>I’m glad our paths crossed.</p>
+              <p>Wishing you a wonderful birthday and an amazing year ahead.</p>
+              <p class="letter__sign">With warm wishes,<br><span class="signature">Amirali</span></p>
+            </article>
+            <button class="btn btn--ghost" id="reread" type="button">Read it again</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. INTERACTIVE STAR SECTION -->
+    <section class="chapter" id="stars" aria-labelledby="stars-title">
+      <header class="chapter__head">
+        <p class="eyebrow reveal">Chapter II</p>
+        <h2 class="title split" id="stars-title">A sky of small wishes</h2>
+      </header>
+
+      <div class="sky-card reveal" id="sky-card">
+        <p class="sky-card__count"><span id="star-found">0</span> of 5 stars found</p>
+
+        <svg class="constellation" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+          <line data-a="0" data-b="1" x1="14" y1="64" x2="32" y2="30"/>
+          <line data-a="1" data-b="2" x1="32" y1="30" x2="52" y2="56"/>
+          <line data-a="2" data-b="3" x1="52" y1="56" x2="72" y2="26"/>
+          <line data-a="3" data-b="4" x1="72" y1="26" x2="88" y2="58"/>
+        </svg>
+
+        <button class="star" type="button" style="--x:14%;--y:64%;--n:0" data-msg="Keep dreaming." aria-label="Star 1 of 5">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#sparkle"/></svg>
+        </button>
+        <button class="star" type="button" style="--x:32%;--y:30%;--n:1" data-msg="Your journey is just beginning." aria-label="Star 2 of 5">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#sparkle"/></svg>
+        </button>
+        <button class="star" type="button" style="--x:52%;--y:56%;--n:2" data-msg="May beautiful things find their way to you." aria-label="Star 3 of 5">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#sparkle"/></svg>
+        </button>
+        <button class="star" type="button" style="--x:72%;--y:26%;--n:3" data-msg="Never stop exploring." aria-label="Star 4 of 5">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#sparkle"/></svg>
+        </button>
+        <button class="star" type="button" style="--x:88%;--y:58%;--n:4" data-msg="There’s always something wonderful ahead." aria-label="Star 5 of 5">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#sparkle"/></svg>
+        </button>
+
+        <p class="star-message" id="star-message" role="status" aria-live="polite">Touch a star.</p>
+      </div>
+    </section>
+
+    <!-- 5. FINAL BIRTHDAY SECTION -->
+    <section class="chapter final" id="wish" aria-labelledby="wish-title">
+      <div class="final__moon" aria-hidden="true">
+        <div class="moon-body">
+          <div class="moon-halo"></div>
+          <svg class="moon-svg" viewBox="0 0 200 200"><use href="#moon-art"/></svg>
+        </div>
+      </div>
+
+      <div class="floaters" aria-hidden="true">
+        <svg class="drift" style="--x:10%;--y:30%;--s:34px;--dur:12s;--delay:-4s;--dx:14px;--rot:26deg" viewBox="0 0 100 100"><use href="#blossom"/></svg>
+        <svg class="drift" style="--x:84%;--y:46%;--s:28px;--dur:14s;--delay:-7s;--dx:-12px;--rot:-24deg" viewBox="0 0 100 100"><use href="#daisy"/></svg>
+        <svg class="drift" style="--x:70%;--y:16%;--s:22px;--dur:11s;--delay:-2s;--dx:10px;--rot:30deg" viewBox="0 0 100 100"><use href="#blossom"/></svg>
+        <svg class="drift" style="--x:22%;--y:70%;--s:30px;--dur:13s;--delay:-5s;--dx:-10px;--rot:-34deg" viewBox="0 0 100 100"><use href="#daisy"/></svg>
+        <svg class="drift" style="--x:60%;--y:78%;--s:36px;--dur:15s;--delay:-9s;--dx:16px;--rot:20deg" viewBox="0 0 100 100"><use href="#blossom"/></svg>
+      </div>
+
+      <div class="final__content">
+        <p class="eyebrow reveal">Chapter III</p>
+        <h2 class="display split" id="wish-title">Make a wish, <em class="name">Mahshid.</em></h2>
+        <p class="lede reveal" style="--d:1600ms">May this year be as wonderful as the dreams you carry.</p>
+        <p class="finale reveal" style="--d:3000ms">Happy Birthday Again! <span class="finale__heart">♡</span></p>
+        <button class="btn btn--ghost reveal" id="send-wish" type="button" style="--d:4000ms">
+          <span id="send-wish-label">Send your wish to the stars</span>
+        </button>
+      </div>
+
+      <div class="sprig sprig--left" aria-hidden="true"><svg viewBox="0 0 120 240"><use href="#sprig"/></svg></div>
+      <div class="sprig sprig--right" aria-hidden="true"><svg viewBox="0 0 120 240"><use href="#sprig"/></svg></div>
+    </section>
+
+    <footer class="footer">
+      <p>Made with care, for Mahshid.</p>
+    </footer>
+  </main>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
